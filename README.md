@@ -17,7 +17,7 @@ CSCM uses an ImageNet-pretrained ViT-B/16 backbone. Images are resized to 224 ×
 The table reports the paper's main results in percent. T1 is the per-class Top-1 accuracy over unseen classes in conventional zero-shot learning (CZSL). In GZSL, U and S denote unseen- and seen-class accuracy, and H is their harmonic mean.
 
 | Dataset | CZSL T1 ↑ | GZSL U ↑ | GZSL S ↑ | GZSL H ↑ |
-| :--- | ---: | ---: | ---: | ---: |
+| :--- | :---: | :---: | :---: | :---: |
 | CUB | 80.01 | 73.27 | 79.93 | **76.46** |
 | AWA2 | 69.07 | 66.89 | 88.12 | **76.05** |
 | SUN | 70.76 | 55.97 | 46.51 | **50.81** |
@@ -53,7 +53,7 @@ python -c "import torch; print('PyTorch:', torch.__version__); print('CUDA build
 Extract the images under `data/`. Put the three index files directly in `info-files/`. [Download the splits and metadata](https://drive.google.com/file/d/1j7bHCOOR6Rug106UkPFhQLirDjYBo--z/view?usp=sharing)
 
 | Dataset | Attributes | Index file | Image layout |
-| :--- | ---: | :--- | :--- |
+| :--- | :---: | :--- | :--- |
 | [CUB-200-2011](http://www.vision.caltech.edu/datasets/cub_200_2011/) | 312 | `info-files/x-CUB-data-image.pth` | `data/CUB_200_2011/CUB_200_2011/images/` |
 | [AWA2](https://cvml.ist.ac.at/AwA2/) | 85 | `info-files/x-AWA2-data-image.pth` | Preserve the index's dataset-relative paths under `data/` |
 | [SUN](https://groups.csail.mit.edu/vision/SUN/hierarchy.html) | 102 | `info-files/x-SUN-data-image.pth` | Preserve the index's dataset-relative paths under `data/` |
