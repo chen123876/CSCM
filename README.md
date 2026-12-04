@@ -6,11 +6,9 @@ CSCM (**Continuous Semantic Contribution Modeling**) is a visual–semantic lear
 
 ## Method
 
-CSCM uses an ImageNet-pretrained ViT-B/16 backbone. Images are resized to 224 × 224, and neighboring 2 × 2 groups of patches are aggregated into a 7 × 7 grid of regions.
+![Overview of the CSCM framework](assets/cscm-framework.png)
 
-<p align="center">
-  <img src="assets/network.png" alt="CSCM framework overview showing patch supervision, semantic contextualization, and classification">
-</p>
+CSCM uses an ImageNet-pretrained ViT-B/16 backbone. Images are resized to 224 × 224, and neighboring 2 × 2 groups of patches are aggregated into a 7 × 7 grid of regions.
 
 - **Continuous Patch Supervision (CPS)** uses attention rollout during training to derive continuous targets from regional contributions. A lightweight PatchCls predictor learns the contextualization requirement of each region.
 - **Residual Semantic Contextualization (RSC)** maps the predicted requirements to continuous gates. Each gate controls how much semantic information is added to a regional feature through a residual update.
