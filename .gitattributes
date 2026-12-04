@@ -1,0 +1,2 @@
+pretrained_models/vit_base_patch16_224/vit_base_patch16_224.pth filter=lfs diff=lfs merge=lfs -text
+checkpoints/CLIP_feature/CLIP_feature.hdf5 filter=lfs diff=lfs merge=lfs -text
